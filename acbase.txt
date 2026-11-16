@@ -1,9 +1,9 @@
 taikonotatsujinAC	 2533
 imastours	566
-gundam_ab	  834
-gaundamuvs	-- error forbidden
+gundam_ab	 835
+gaundamuvs	 721
 mahjongfightgirl	 400
-mahjongfigntclub	835
+mahjongfigntclub	829
 kimetsu	 1232
 #筐体かどう
 https://github.com/sokudon/ac-goods-cp-map
