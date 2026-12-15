@@ -1,10 +1,10 @@
-taikonotatsujinAC	 2541
-imastours	562
-gundam_ab	 837
-gaundamuvs	 720
-mahjongfightgirl	 400
-mahjongfigntclub	831
-kimetsu	 1238
+taikonotatsujinAC	 2547
+imastours	563
+gundam_ab	 841
+gaundamuvs	 723
+mahjongfightgirl	 402
+mahjongfigntclub	830
+kimetsu	 1239
 #筐体かどう
 https://github.com/sokudon/ac-goods-cp-map
 https://www.threads.net/@strmdn
